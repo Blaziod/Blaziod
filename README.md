@@ -23,10 +23,10 @@ I'm Princestan Uwoh. I'm doing a **Master's in Cybersecurity at Queensland Unive
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://github.com/Blaziod/security-journal"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Blaziod&repo=security-journal&theme=dracula" alt="security-journal" /></a>
+      <a href="https://github.com/Blaziod/security-journal"><img src="assets/security-journal.svg" alt="security-journal" /></a>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/Blaziod/movie-review-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Blaziod&repo=movie-review-platform&theme=dracula" alt="movie-review-platform" /></a>
+      <a href="https://github.com/Blaziod/movie-review-platform"><img src="assets/movie-review-platform.svg" alt="movie-review-platform" /></a>
     </td>
     <td align="center" width="33%">
       <a href="https://myidento.com"><b>MyIdento</b></a><br />
